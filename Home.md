@@ -1,7 +1,7 @@
 Welcome to Apple Pie Club's Wiki 
 
 
-Individual Logs - 
+Individual Logs - https://github.com/apple-pie-club/apple-pie-club-soen341_project_w25/wiki/Individual-Logs
 
 Minutes - 
 
