@@ -1,9 +1,6 @@
 ### **Sprint 1 Individual Logs**
 
-#### Hugo Moslener – 40241091 :
-- Organized documentation (240mins) - Filled in the sprint table, took records of meeting minutes, organized repo labels, created burndown chart
-- Created a UI for adding users to channels for Admins (60mins) - created a lightbox with HTML and CSS 
-
+#### Hugo Moslener – 40241091 : [Link](https://docs.google.com/document/d/19GAP3OtIoEf5-vCPVXHwyH2GWXUyYQvhCbK3IDyKEus/edit?usp=sharing)
 #### Mohamed Ahmed – 40229758 :
 
 #### Darcy McCoy – 40234556 : 
