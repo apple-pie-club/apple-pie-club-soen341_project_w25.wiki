@@ -3,7 +3,7 @@ Welcome to Apple Pie Club's Wiki
 
 Individual Logs - https://github.com/apple-pie-club/apple-pie-club-soen341_project_w25/wiki/Individual-Logs
 
-Minutes - 
+Minutes - https://github.com/apple-pie-club/apple-pie-club-soen341_project_w25/wiki/Minutes
 
 Participation Record -
 
