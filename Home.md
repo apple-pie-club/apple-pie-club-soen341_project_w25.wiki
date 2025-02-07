@@ -1,16 +1,17 @@
 # apple-pie-club-soen341_project_w25 wiki
 
-## Apple Pie Club Meeting Minutes #1  - 01.30.2025 
+## Meeting Minutes - Apple Pie Club_Sprint 1_Meeting 1_01.30.2025 
 
 ### Participants Present: 
-Darcy – Scrum Master – in person 
+Darcy – Scrum Master – in person
 Hugo – Secretary – in person 
 Lucas – in person 
 Marwa – by phone arrived at 12:00 
 Justyne – in person arrived 15 mins after first three 
 Mohamed – in person arrived around 10 mins after Lucas, Hugo, and Darcy 
 
-### Absent: 
+### Absent:
+None
 
 ### Topics planned on discussing: 
 
