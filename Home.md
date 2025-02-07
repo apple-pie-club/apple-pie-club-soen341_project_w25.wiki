@@ -7,6 +7,6 @@ Minutes - https://github.com/apple-pie-club/apple-pie-club-soen341_project_w25/w
 
 Participation Record - https://github.com/apple-pie-club/apple-pie-club-soen341_project_w25/wiki/Participation-Record
 
-Spring Planning - 
+Spring Planning - https://github.com/apple-pie-club/apple-pie-club-soen341_project_w25/wiki/Sprint-Planning
 
  
