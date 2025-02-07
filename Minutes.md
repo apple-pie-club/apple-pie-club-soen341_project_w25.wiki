@@ -1,6 +1,6 @@
 Sprint 1 - meeting 1
 
-
+https://liveconcordia-my.sharepoint.com/:w:/g/personal/h_moslen_live_concordia_ca/EYJDnpHnPplCvZpbZ13yyWMBlaAKhK04lKnmbqxopYnXJQ?e=Yrkj5B
 
 Sprint 1 - meeting 2 
 
