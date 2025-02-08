@@ -9,6 +9,6 @@
 
 #### Marwa Hammani – 40289362 : 
 
-#### Justyne Phan – 40278509 : 
+#### Justyne Phan – 40278509 : https://docs.google.com/document/d/1HoCR8Ue6ICw7odJmrdtyTjoDpQ7n7dHqkeGYQzlAd7o/edit?usp=sharing
 
 ### **Sprint 2 Individual Logs**
