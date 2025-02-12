@@ -1,7 +1,7 @@
 ### **Sprint 1 Individual Logs**
 
 #### Hugo Moslener – 40241091 : [Link](https://docs.google.com/document/d/19GAP3OtIoEf5-vCPVXHwyH2GWXUyYQvhCbK3IDyKEus/edit?usp=sharing)
-#### Mohamed Ahmed – 40229758 :
+#### Mohamed Ahmed – 40229758 : https://docs.google.com/document/d/1uadhEIXXFrK5jGKsCEQC2641wolDWm51rK8QVwiuw_o/edit?usp=sharing
 
 #### Darcy McCoy – 40234556 : [Link](https://docs.google.com/document/d/13lBtDq6ijEHo_HIHNrnrWC7g2jCHoWqKqxIOarrR-Hc/edit)
 
