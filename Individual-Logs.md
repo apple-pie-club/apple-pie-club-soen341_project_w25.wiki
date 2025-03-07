@@ -13,3 +13,4 @@ Marwa Hammani – 40289362 : https://docs.google.com/document/d/1vSKf0nkmdIFmnz_
 Justyne Phan – 40278509 : https://docs.google.com/document/d/1HoCR8Ue6ICw7odJmrdtyTjoDpQ7n7dHqkeGYQzlAd7o/edit?usp=sharing
 
 # **Sprint 2 Individual Logs**
+Justyne Phan – 40278509 : https://docs.google.com/document/d/1kDnW7VzUKYNNTdWBkcDU0D7KtGzXjyFSy7_-8Xb_2bM/edit?usp=sharing
