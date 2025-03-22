@@ -21,3 +21,9 @@ https://liveconcordia-my.sharepoint.com/:w:/g/personal/h_marw_live_concordia_ca/
 _Meeting 5_
 
 https://liveconcordia-my.sharepoint.com/:w:/g/personal/h_marw_live_concordia_ca/EQnq0ll4znRKiJpilRH2ZJ8BOxbD5gpyrIV1vZMj0gj1Mw?e=KP4e1n
+
+# **Sprint 3**
+
+_Meeting 6_
+
+https://liveconcordia-my.sharepoint.com/:w:/g/personal/h_marw_live_concordia_ca/EXoq8OWzUfpJoPhjFrUhfz8BdyyJOol7Y7HlfNRj2yCcGg?e=1ShsPV
