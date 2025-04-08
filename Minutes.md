@@ -34,8 +34,8 @@ https://liveconcordia-my.sharepoint.com/:w:/g/personal/h_marw_live_concordia_ca/
 
 # **Sprint 4**
 
-__Meeting 8__
+_Meeting 8_
 
-__Meeting 9__
+_Meeting 9_
 
-__Meeting 10__
+_Meeting 10_
