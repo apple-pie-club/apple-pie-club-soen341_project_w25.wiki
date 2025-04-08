@@ -36,6 +36,12 @@ https://liveconcordia-my.sharepoint.com/:w:/g/personal/h_marw_live_concordia_ca/
 
 _Meeting 8_
 
+https://liveconcordia-my.sharepoint.com/:w:/g/personal/h_marw_live_concordia_ca/ERk-_Qqo7gFGo3MjOrBf2I0BmjsJuFfVooFsgoktxMuPEw?e=w4GWRF
+
 _Meeting 9_
 
+https://liveconcordia-my.sharepoint.com/:w:/g/personal/h_marw_live_concordia_ca/EfkSS0-q1VNEuq2s2sk2feABwRoi0YYzkdgoPF8Ypt0z3w?e=RNliyv
+
 _Meeting 10_
+
+https://liveconcordia-my.sharepoint.com/:w:/g/personal/h_marw_live_concordia_ca/Edl68sAfHy5JvzjeafHc0E4BOseV84ePu8laRBVejoDYOQ?e=vGJLkG
