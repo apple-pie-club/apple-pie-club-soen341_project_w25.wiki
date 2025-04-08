@@ -31,3 +31,11 @@ https://liveconcordia-my.sharepoint.com/:w:/g/personal/h_marw_live_concordia_ca/
 _Meeting 7_
 
 https://liveconcordia-my.sharepoint.com/:w:/g/personal/h_marw_live_concordia_ca/EZSwjo6AsYpBnjdLmGr0ZuUBuOVAnQDOExz4O60bu56zvQ?e=EN1BPX
+
+# **Sprint 4**
+
+__Meeting 8__
+
+__Meeting 9__
+
+__Meeting 10__
