@@ -1,1 +1,1 @@
-![plant](https://github.com/user-attachments/assets/938193d3-b318-497e-9e63-8de6fb3fdc34)
+![plant](https://github.com/user-attachments/assets/5a176f0d-3dd4-46be-9496-7725ff140bea)
